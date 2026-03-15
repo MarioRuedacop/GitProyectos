@@ -35,4 +35,5 @@ LINES TERMINATED BY '\r\n';
 
 SHOW VARIABLES LIKE 'secure_file_priv';
 
+-- Hola mundo 
 SELECT * FROM app_programa.usuarios;
